@@ -41,6 +41,11 @@
   <td></td>
  </tr>
  <tr>
+  <td>addslashes</td>
+  <td><a target='_blank' href='http://php.net/manual/en/function.addslashes.php'>php</a></td>
+  <td></td>
+ </tr>
+ <tr>
   <td>(partial) str_pad</td>
   <td><a target='_blank' href='http://php.net/manual/en/function.str-pad.php'>php</a></td>
   <td></td>
